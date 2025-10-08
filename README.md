@@ -1,2 +1,0 @@
-# Aksazz_repo
-Sinau
